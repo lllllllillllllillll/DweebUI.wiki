@@ -10,4 +10,4 @@
 
 ### Docker Container
 * Download and Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
-* `docker run -d -p 8000:8000 -v dweebui:/app -v /var/run/docker.sock:/var/run/docker.sock lllllllillllllillll/dweebui:v0.60`
+* `docker run -d -p 8000:8000 -v dweebui:/app/config -v /var/run/docker.sock:/var/run/docker.sock lllllllillllllillll/dweebui:v0.60`

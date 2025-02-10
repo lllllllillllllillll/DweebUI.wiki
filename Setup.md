@@ -1,7 +1,7 @@
 ## Windows & MacOS
 ### Bare-Metal
 * Download and Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
-* Download and Install [Node.js (v.20.13.1+)](https://nodejs.org/en)
+* Download and Install [Node.js (v.20+)](https://nodejs.org/en)
 * Download the latest [DweebUI.zip](https://github.com/lllllllillllllillll/DweebUI/archive/refs/heads/main.zip) 
 * Extract the zip then open a terminal in the new folder.
 * Enter `npm i`
